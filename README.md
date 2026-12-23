@@ -1,6 +1,6 @@
 <p>
   <a href="https://github.com/lvii-keyoflife">
-    <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-hero?username=lvii-keyoflife&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F372595137%3Fu%3D229511ac79583ba51010c3c922bbd095dc29d7be%26v%3D4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-hero?username=lvii-keyoflife&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F372595137%3Fu%3D229511ac79583ba51010c3c922bbd095dc29d7be%26v%3D4&amp;mode=light" alt="lvii-keyoflife — Architectural Blueprint CAD" width="100%"></picture>
+    <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-hero?username=lvii-keyoflife&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F372595137%3Fu%3D229511ac79583ba51010c3c922bbd095dc29d7be%26v%3D4&amp;mode=dark&amp;v=2"><img src="https://www.gitskins.com/api/section/skin-hero?username=lvii-keyoflife&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F372595137%3Fu%3D229511ac79583ba51010c3c922bbd095dc29d7be%26v%3D4&amp;mode=light&amp;v=2" alt="lvii-keyoflife — Architectural Blueprint CAD" width="100%"></picture>
   </a>
 </p>
 
